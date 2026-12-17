@@ -11,6 +11,15 @@
 		border-bottom: none;
 		position: relative;
 
+		// Font Awesome's base classes (fa-solid, fa-brands, ...) set the icon font on the
+		// element itself; keep the text on the page font. The icon font is applied to :before.
+		&.fa,
+		&.fa-solid,
+		&.fa-regular,
+		&.fa-brands {
+			font: inherit;
+		}
+
 		> .label {
 			display: none;
 		}
@@ -23,7 +32,7 @@
 
 		&.brands {
 			&:before {
-				font-family: 'Font Awesome 5 Brands';
+				font-family: 'Font Awesome 6 Brands';
 			}
 		}
 	}

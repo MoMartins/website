@@ -1,4 +1,4 @@
-@import 'fontawesome-all.min.css';
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css");
 @import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,600,700,300i,600i,700i|Raleway:600,800");
 /*
 	Paradigm Shift by HTML5 UP
@@ -1774,7 +1774,7 @@ input[type=radio] + label:before {
   text-rendering: auto;
   line-height: 1;
   text-transform: none !important;
-  font-family: "Font Awesome 5 Free";
+  font-family: "Font Awesome 6 Free";
   font-weight: 900;
 }
 input[type=checkbox] + label,
@@ -1878,12 +1878,15 @@ input[type=radio] + label:before {
   text-rendering: auto;
   line-height: 1;
   text-transform: none !important;
-  font-family: "Font Awesome 5 Free";
+  font-family: "Font Awesome 6 Free";
   font-weight: 400;
 }
 .icon {
   border-bottom: none;
   position: relative;
+}
+.icon.fa, .icon.fa-solid, .icon.fa-regular, .icon.fa-brands {
+  font: inherit;
 }
 .icon > .label {
   display: none;
@@ -1892,7 +1895,7 @@ input[type=radio] + label:before {
   font-weight: 900;
 }
 .icon.brands:before {
-  font-family: "Font Awesome 5 Brands";
+  font-family: "Font Awesome 6 Brands";
 }
 
 /* Image */
